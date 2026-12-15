@@ -4,7 +4,7 @@ An Arduino Uno–based incubator controller that uses a **DHT11** sensor to moni
 
 > Course project for **EEE 3506 – Microprocessor & Interfacing Sessional**, Department of EEE.
 
-![Hardware setup](images/hardware-setup.png)
+![Hardware setup](hardware-setup.png)
 
 ---
 
@@ -34,7 +34,7 @@ An Arduino Uno–based incubator controller that uses a **DHT11** sensor to moni
 
 ## 🔌 Circuit Diagram
 
-![Circuit diagram](images/circuit-diagram.png)
+![Circuit diagram](circuit-diagram.png)
 
 *Fig. 1: Circuit diagram of the project (Proteus).*
 
@@ -67,7 +67,7 @@ The DHT11 sends digital temperature and humidity data to the Arduino, which make
 
 ### Flowchart
 
-![Flowchart](images/flowchart.png)
+![Flowchart](flowchart.png)
 
 *Fig. 2: Flow chart of the system.*
 
@@ -102,7 +102,7 @@ The DHT11 sends digital temperature and humidity data to the Arduino, which make
 
 | System start | Temperature below threshold | Temperature above threshold |
 |:---:|:---:|:---:|
-| ![Proteus startup](images/proteus-startup.png) | ![Proteus below threshold](images/proteus-below-threshold.png) | ![Proteus above threshold](images/proteus-above-threshold.png) |
+| ![Proteus startup](proteus-startup.png) | ![Proteus below threshold](proteus-below-threshold.png) | ![Proteus above threshold](proteus-above-threshold.png) |
 | LCD shows `Incubator Ready` | `T:34.0C H:67%` → `Heater & Fan ON` | `T:39.0C H:67%` → `System Stable` |
 
 ---
@@ -111,10 +111,10 @@ The DHT11 sends digital temperature and humidity data to the Arduino, which make
 
 | System start | Temperature below threshold | Temperature above threshold |
 |:---:|:---:|:---:|
-| ![Hardware startup](images/hardware-startup.png) | ![Heater on](images/hardware-heater-on.png) | ![System stable](images/hardware-system-stable.png) |
+| ![Hardware startup](hardware-startup.png) | ![Heater on](hardware-heater-on.png) | ![System stable](hardware-system-stable.png) |
 | `Incubator Ready` | `T:36.4C H:57%` → `Heater & Fan ON` | `T:39.2C H:51%` → `System Stable` |
 
-![Hardware setup](images/hardware-setup.png)
+![Hardware setup](hardware-setup.png)
 
 *The prototype built inside an insulated box, with the bulb and fan mounted in the chamber.*
 
